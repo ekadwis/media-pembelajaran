@@ -1,0 +1,196 @@
+/* style.css */
+/* Warna tema: ceria dan pastel */
+:root {
+  --primary-color: #7dd3fc; /* Biru pastel */
+  --secondary-color: #cde2fb;
+
+  --text-color: #1e293b; /* Teks utama */
+  --background-color: #cde2fb; /* Kuning pastel pucat */
+  /* --font-game: 'Comic Sans MS', cursive, sans-serif;  */
+  --font-game: 'Poppins', cursive, sans-serif; 
+}
+
+/* HomePage */
+
+.landing-page {
+  background-image: url('../assets/images/bg-landingpage.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.landing-page h1 {
+  font-size: 52pt;
+}
+
+.landing-page h3 {
+  margin-top: -20px;
+}
+
+.landing-page .container {
+  margin-top: -100px;
+}
+
+.button-landingpage {
+  display: flex; /* Menggunakan Flexbox */
+  justify-content: space-between; /* Menyebar tombol ke kiri dan kanan */
+  align-items: center; /* Vertikal rata tengah */
+  width: 30%; /* Lebar maksimal */
+  padding: 0 20px; /* Opsional: memberi jarak di kiri dan kanan */
+  margin-top: 20px; /* Beri sedikit jarak dari elemen sebelumnya */
+}
+
+.button-landingpage button {
+  padding: 15px 30px; /* Ukuran tombol */
+  font-size: 1.2rem; /* Ukuran teks */
+  border-radius: 10px; /* Membuat sudut tombol melengkung */
+  cursor: pointer;
+}
+
+
+/*  */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-game);
+  background-size: cover;
+  color: var(--text-color);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-game);
+  letter-spacing: 2px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 10px 20px;
+}
+
+button {
+  background: linear-gradient(135deg, #7dd3fc, #FDACAC);
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+button:hover {
+  background: #7dd3fc;
+  transform: translateY(-5px);
+}
+
+button:active {
+  transform: translateY(2px);
+}
+
+#question {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#options button {
+  display: block;
+  margin: 10px auto;
+  width: 60%;
+}
+
+#timer {
+  background: #ef4444; /* Merah lembut */
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+}
+
+/* Background animasi */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-size: 80px, 150px;
+  animation: moveBg 20s linear infinite;
+  z-index: -1;
+}
+
+@keyframes moveBg {
+  0% {
+    background-position: 0 0, 0 0;
+  }
+  100% {
+    background-position: -800px 800px, 0 -200px;
+  }
+}
+
+/* Slide khusus belajar */
+.carousel {
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+}
+
+.carousel img {
+  max-height: 300px;
+  animation: bounce 4s ease infinite;
+}
+
+.carousel .content-container {
+  text-align: left;
+  margin-left: 20px;
+}
+
+.carousel #next-btn {
+  background-color: var(--primary-color);
+}
+
+.carousel #next-btn:hover {
+  background-color: var(--secondary-color);
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Halaman hasil kuis */
+#score {
+  background-color: #34d399; /* Hijau pastel */
+  color: #fff;
+  padding: 15px;
+  display: inline-block;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+#message {
+  color: #6b7280;
+  font-size: 1.2rem;
+}
+
+/* Tambahkan style lain sesuai kebutuhan */

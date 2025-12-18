@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --primary-color: #7dd3fc; /* Biru pastel */
+  --accent-color: #fdacac; /* Pink pastel */
+  --text-color: #1e293b; /* Teks utama */
+  --font-game: 'Roboto', sans-serif; /* Font utama */
+}
+
+/* Styling Body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-game);
+  background: #0D4715;
+  color: var(--text-color);
+}
+
+/* Grid Layout untuk carousel */
+.carousel {
+  display: grid;
+  grid-template-columns: 40% 60%; /* Kolom kiri (gambar) dan kanan (teks) */
+  align-items: center; /* Vertikal rata tengah */
+  background: rgba(255, 255, 255, 0.8); /* Kontainer putih semi-transparan */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Efek bayangan */
+  /* border-radius: 12px; */
+}
+
+/* Gambar di sebelah kiri */
+.image-container img {
+  width: 100%; /* Lebar penuh untuk kolom gambar */
+  height: auto; /* Menjaga rasio tinggi gambar */
+
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2); /* Efek bayangan gambar */
+}
+
+/* Kontainer teks di sebelah kanan */
+.content-container {
+  margin-left: 10px;
+}
+
+.content-container h2 {
+  font-size: 32pt;
+  font-weight: bold;
+  color: var(--text-color);
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.content-container p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+.penjelasan {
+  background-color: #fdfdfd;
+  border: 1px solid #000;
+  padding: 25px;
+  text-align: left;
+  border-radius: 20px;
+  margin: auto;
+  width: 80%;
+}
+
+/* Navigasi (Tombol Next di kanan bawah) */
+.navigation {
+  margin-top: 50px;
+  text-align: right; /* Rata kanan untuk tombol */
+  margin-right: 50px;
+}
+
+.navigation .btn {
+  background: var(--primary-color);
+  color: white;
+  padding: 10px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.navigation .btn:hover {
+  background-color: var(--accent-color);
+  transform: translateY(-4px);
+}
+.navigation .btn:active {
+  transform: translateY(2px);
+}
+
+/* Efek animasi bounce untuk gambar */
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
