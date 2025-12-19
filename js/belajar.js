@@ -47,7 +47,7 @@ const slides = [
     `,
   },
   {
-    image: "assets/images/materi7.jpg",
+    image: "assets/images/materi5.jpg",
     judul: 'Macam Macam Perubahan Wujud Benda (1)',
     text: `
       <ol>
